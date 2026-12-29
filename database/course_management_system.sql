@@ -78,6 +78,21 @@ CREATE TABLE IF NOT EXISTS teaching_logs (
     FOREIGN KEY (reviewed_by) REFERENCES users(user_id)
 );
 
+
+
+INSERT INTO courses
+(course_name, description, start_date, end_date, total_planned_hours, status)
+VALUES
+('Java Full Stack', 'Complete Java Full Stack Development', '2026-01-01', '2026-03-31', 180.00, 'ongoing'),
+
+('Python Programming', 'Python Programming and Development', '2026-01-05', '2026-03-15', 120.00, 'ongoing'),
+
+('MERN Stack', 'MongoDB, Express, React and Node.js', '2026-02-01', '2026-05-31', 200.00, 'planned'),
+
+('Data Science', 'Data Analysis and Machine Learning', '2026-01-10', '2026-04-30', 160.00, 'ongoing'),
+
+('Web Development', 'HTML, CSS, JavaScript and Bootstrap', '2025-10-01', '2025-12-15', 100.00, 'completed');
+
 INSERT INTO users (name, email, password, phone, designation, role, status)
 VALUES
 ('Tanishka Patil', 'tanishka@gmail.com', '123456', '9876543210', 'Admin', 'admin', 'active'),
@@ -85,4 +100,5 @@ VALUES
 ('Priya Sharma', 'priya@gmail.com', 'priya123', '9876543212', 'Teaching Staff', 'staff', 'active'),
 ('Amit Shah', 'amit@gmail.com', 'amit123', '9876543213', 'Lab Assistant', 'staff', 'active'),
 ('Sneha More', 'sneha@gmail.com', 'sneha123', '9876543214', 'Coordinator', 'coordinator', 'inactive');
+
 
