@@ -78,4 +78,11 @@ CREATE TABLE IF NOT EXISTS teaching_logs (
     FOREIGN KEY (reviewed_by) REFERENCES users(user_id)
 );
 
+INSERT INTO users (name, email, password, phone, designation, role, status)
+VALUES
+('Tanishka Patil', 'tanishka@gmail.com', '123456', '9876543210', 'Admin', 'admin', 'active'),
+('Rahul Patil', 'rahul@gmail.com', 'rahul123', '9876543211', 'Course Coordinator', 'coordinator', 'active'),
+('Priya Sharma', 'priya@gmail.com', 'priya123', '9876543212', 'Teaching Staff', 'staff', 'active'),
+('Amit Shah', 'amit@gmail.com', 'amit123', '9876543213', 'Lab Assistant', 'staff', 'active'),
+('Sneha More', 'sneha@gmail.com', 'sneha123', '9876543214', 'Coordinator', 'coordinator', 'inactive');
 
