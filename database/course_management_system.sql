@@ -101,4 +101,68 @@ VALUES
 ('Amit Shah', 'amit@gmail.com', 'amit123', '9876543213', 'Lab Assistant', 'staff', 'active'),
 ('Sneha More', 'sneha@gmail.com', 'sneha123', '9876543214', 'Coordinator', 'coordinator', 'inactive');
 
+INSERT INTO modules
+(course_id, module_name, description, planned_hours, status)
+VALUES
+(1, 'Core Java', 'OOP concepts, classes, objects and inheritance', 40.00, 'completed'),
 
+(2, 'Python Basics', 'Variables, loops, functions and data types', 30.00, 'in_progress'),
+
+(3, 'React JS', 'Components, props, state and hooks', 50.00, 'pending'),
+
+(4, 'Machine Learning', 'Regression and classification algorithms', 45.00, 'in_progress'),
+
+(5, 'HTML and CSS', 'HTML elements, forms and CSS styling', 25.00, 'completed');
+
+INSERT INTO schedules
+(course_id, module_id, staff_id, schedule_date, start_time, end_time,
+session_type, topic, status, created_by)
+VALUES
+
+(1, 1, 3, '2026-12-20', '09:00:00', '11:00:00',
+'theory', 'Introduction to OOP', 'completed', 1),
+
+(2, 2, 4, '2026-12-21', '11:00:00', '13:00:00',
+'practical', 'Python Functions', 'completed', 1),
+
+(3, 3, 5, '2026-12-30', '09:00:00', '12:00:00',
+'lab', 'React Components', 'scheduled', 2),
+
+(4, 4, 3, '2026-12-31', '13:00:00', '15:00:00',
+'theory', 'Linear Regression', 'scheduled', 2),
+
+(5, 5, 4, '2027-01-02', '10:00:00', '12:00:00',
+'workshop', 'HTML Forms and CSS', 'scheduled', 1);
+
+INSERT INTO teaching_logs
+(schedule_id, staff_id, topics_covered, actual_start_time,
+actual_end_time, hours_completed, remarks, status,
+reviewed_by, rejection_reason, reviewed_at)
+VALUES
+
+(1, 3, 'Classes, Objects and Inheritance',
+'09:00:00', '11:00:00', 2.00,
+'Session completed successfully',
+'approved', 1, NULL, CURRENT_TIMESTAMP),
+
+(2, 4, 'Python Functions and Lambda Functions',
+'11:00:00', '13:00:00', 2.00,
+'Practical exercises completed',
+'pending', NULL, NULL, NULL),
+
+(3, 5, 'React Components and Props',
+'09:00:00', '12:00:00', 3.00,
+'React practical completed',
+'pending', NULL, NULL, NULL),
+
+(4, 3, 'Simple Linear Regression',
+'13:00:00', '15:00:00', 2.00,
+'Explained regression with examples',
+'rejected', 1,
+'Practical demonstration was incomplete',
+CURRENT_TIMESTAMP),
+
+(5, 4, 'HTML Forms and CSS Styling',
+'10:00:00', '12:00:00', 2.00,
+'Workshop completed successfully',
+'approved', 2, NULL, CURRENT_TIMESTAMP);
